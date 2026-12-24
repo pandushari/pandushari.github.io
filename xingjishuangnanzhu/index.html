@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星际双男主abo军校_热血机甲与情感羁绊_星际军校设定解析</title>
+<meta name="description" content="星轨之约：聚焦星际双男主abo军校，讲透Alpha与Omega双主角在帝国军校的成长、机甲实战、信息素设定与同人剧情解析。">
+<meta name="keywords" content="星际双男主abo军校,星际军校,双男主,abo设定,机甲,Alpha,Omega">
+<link rel="canonical" href="https://www.xingguizhiyue.example/">
+<meta property="og:title" content="星际双男主abo军校_热血机甲与情感羁绊_星际军校设定解析">
+<meta property="og:description" content="星轨之约专题站：星际双男主abo军校世界观、人物、赛事与剧情线全解读。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星轨之约",
+  "alternateName": "星际双男主abo军校主题站",
+  "url": "https://www.xingguizhiyue.example/",
+  "description": "以星际双男主abo军校为核心的品牌专题站，提供设定解析、人物档案、赛事资讯与剧情点评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星轨之约内容组",
+    "url": "https://www.xingguizhiyue.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3b4ea8;
+  --brand-2:#6a4bd0;
+  --accent:#e8578a;
+  --accent-soft:#ffd9e6;
+  --ink:#1b1f33;
+  --ink-2:#3d4460;
+  --muted:#6b7391;
+  --bg:#eef1fa;
+  --bg-2:#e2e7f7;
+  --card:#ffffff;
+  --line:#cfd6ea;
+  --ok:#0f9c72;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,52,110,.10);
+  --shadow-lg:0 18px 48px rgba(43,52,110,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1100px 520px at 88% -8%, #d9defb 0%, rgba(217,222,251,0) 62%),
+    radial-gradient(900px 480px at 6% 12%, #ffe3ee 0%, rgba(255,227,238,0) 58%),
+    var(--bg);
+  line-height:1.78;
+  font-size:clamp(15px,0.55vw + 13.2px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(238,241,250,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.72rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.02rem,1.4vw,1.28rem);
+  letter-spacing:.02em;color:var(--ink);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.7rem;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(59,78,168,.34);
+  flex:0 0 auto;
+}
+.logo small{display:block;font-weight:500;font-size:.62rem;color:var(--muted);letter-spacing:.16em}
+nav.main-nav ul{
+  display:flex;align-items:center;gap:.1rem;list-style:none;margin:0;padding:0;
+}
+nav.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:.6rem;
+  font-size:.93rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#dfe4f8;color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:.7rem;padding:.5rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+  transition:border-color .2s,background .2s;
+}
+.nav-toggle:hover{border-color:var(--brand)}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(circle,rgba(107,75,208,.22) 1px,transparent 1.6px);
+  background-size:26px 26px;opacity:.55;
+  mask-image:linear-gradient(180deg,#000 0%,transparent 78%);
+}
+.hero-grid{
+  position:relative;display:grid;
+  grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--brand);font-size:.78rem;font-weight:700;letter-spacing:.06em;
+  padding:.34rem .78rem;border-radius:999px;box-shadow:var(--shadow);
+}
+.badge i{width:.42rem;height:.42rem;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.75rem,3.5vw,2.85rem);
+  line-height:1.26;letter-spacing:-.01em;margin:.85rem 0 .8rem;font-weight:800;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2) 48%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{color:var(--ink-2);font-size:clamp(.95rem,1.1vw,1.06rem);max-width:38rem;margin:0 0 1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:.8rem;font-weight:700;font-size:.93rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(74,80,180,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);color:#fff}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;max-width:30rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.1rem,1.7vw,1.5rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.76rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#0c1130;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1rem .85rem;
+  background:linear-gradient(180deg,rgba(12,17,48,0),rgba(12,17,48,.86) 62%);
+  color:#eef1ff;font-size:.82rem;line-height:1.5;
+}
+.hero-visual figcaption b{display:block;font-size:.95rem;margin-bottom:.15rem}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.eyebrow{
+  font-size:.76rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,2.3vw,2rem);line-height:1.32;margin:0 0 .65rem;font-weight:800;letter-spacing:-.01em}
+h3{font-size:clamp(1.02rem,1.35vw,1.2rem);margin:0 0 .5rem;font-weight:800;line-height:1.42}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{
+  background:linear-gradient(180deg,rgba(226,231,247,0) 0%,rgba(226,231,247,.62) 12%,rgba(226,231,247,.62) 88%,rgba(226,231,247,0) 100%);
+}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b9c2e4}
+.card p{margin:.4rem 0 0;color:var(--ink-2);font-size:.93rem}
+.card .tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);
+  background:#e6eafb;border-radius:999px;padding:.18rem .6rem;margin-bottom:.55rem;
+}
+
+/* Figure card */
+.figure-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.figure-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.figure-card:hover img{transform:scale(1.045)}
+.figure-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.figure-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem}
+.chip{
+  font-size:.72rem;font-weight:700;padding:.2rem .58rem;border-radius:.5rem;
+  background:#eef1fc;color:var(--ink-2);border:1px solid var(--line);
+}
+.chip.alpha{background:#e3e8ff;color:#2f3f9c;border-color:#c3cdf5}
+.chip.omega{background:var(--accent-soft);color:#a92c5d;border-color:#f6bcd1}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.filter-btn{
+  font-family:inherit;font-size:.85rem;font-weight:700;cursor:pointer;
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#f3f5fd;color:var(--ink-2);transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(74,80,180,.28)}
+.search-box{position:relative;flex:1 1 15rem;max-width:19rem}
+.search-box input{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.5rem .9rem .5rem 2.1rem;
+  border-radius:999px;border:1px solid var(--line);background:#f7f9ff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,78,168,.16)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.78rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1rem;
+}
+.result-hint{font-size:.84rem;color:var(--muted);margin:.2rem 0 1rem;min-height:1.2em}
+
+/* Article list */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:var(--shadow);position:relative;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.tl-item::before{
+  content:"";position:absolute;left:0;top:1.2rem;bottom:1.2rem;width:4px;border-radius:0 4px 4px 0;
+  background:linear-gradient(180deg,var(--brand),var(--accent));opacity:.85;
+}
+.tl-item:hover{transform:translateX(4px);box-shadow:var(--shadow-lg);border-color:#b9c2e4}
+.tl-date{font-size:.75rem;font-weight:800;letter-spacing:.08em;color:var(--accent)}
+.tl-item p{color:var(--ink-2);font-size:.93rem;margin:.35rem 0 0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:background .18s;
+}
+.faq-q:hover{background:#f2f5fd}
+.faq-q .arrow{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:#e6eafb;color:var(--brand);display:grid;place-items:center;
+  font-size:.8rem;transition:transform .25s,background .25s;
+}
+.faq-item[data-open="true"] .faq-q .arrow{transform:rotate(180deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;
+}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* Interaction row */
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem}
+.act{
+  font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.38rem .82rem;border-radius:999px;border:1px solid var(--line);
+  background:#f4f6fe;color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.act[aria-pressed="true"].like{background:var(--accent);border-color:var(--accent);color:#fff}
+.act[aria-pressed="true"].fav{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Comment block */
+.comments{margin-top:1rem;border-top:1px dashed var(--line);padding-top:.9rem;display:none}
+.comments[data-show="true"]{display:block}
+.comment{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px solid #eef1f9}
+.comment:last-child{border-bottom:none}
+.avatar{
+  flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.comment b{font-size:.86rem}
+.comment p{margin:.1rem 0 0;font-size:.88rem;color:var(--ink-2)}
+
+/* CTA strip */
+.cta-strip{
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  background:linear-gradient(125deg,#2b3690 0%,#4a3aa8 46%,#8c3b7d 100%);
+  color:#eef1ff;display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-strip::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.24),rgba(255,255,255,0) 70%);
+}
+.cta-strip h2{color:#fff;margin-bottom:.6rem}
+.cta-strip p{color:#d9dffb;margin:0 0 1.1rem;max-width:34rem}
+.cta-strip .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-strip .btn-ghost:hover{background:#fff;color:var(--brand)}
+
+/* Footer */
+.site-footer{
+  background:#141a33;color:#c8cfe8;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;font-weight:800}
+.site-footer p{font-size:.86rem;color:#9ba4c6;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer li a{color:#c8cfe8;font-size:.86rem}
+.site-footer li a:hover{color:#fff}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8892b8;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#141a33;color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .26s,transform .26s;z-index:120;
+}
+.toast[data-show="true"]{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,22,44,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:130;
+}
+.modal-mask[data-show="true"]{display:grid}
+.modal{
+  background:var(--card);border-radius:var(--radius);max-width:34rem;width:100%;
+  padding:1.5rem;box-shadow:var(--shadow-lg);border:1px solid var(--line);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal-field{display:grid;gap:.4rem;margin-top:1rem}
+.modal-field label{font-size:.82rem;font-weight:700;color:var(--ink-2)}
+.modal-field input,.modal-field textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.6rem .8rem;border-radius:.6rem;
+  border:1px solid var(--line);background:#f7f9ff;color:var(--ink);
+}
+.modal-field textarea{min-height:6rem;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);font-size:1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top[data-show="true"]{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);border-color:var(--brand)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-strip{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(238,241,250,.98);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(43,52,110,.14);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav[data-open="true"]{max-height:24rem}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;padding:.5rem .6rem .8rem;gap:.15rem}
+  nav.main-nav a{padding:.7rem .8rem;font-size:.98rem}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat{padding:.65rem .7rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-strip{border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星轨之约首页">
+      <span class="logo-mark" aria-hidden="true">星</span>
+      <span>星轨之约<small>星际双男主·军工叙事</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#cast">人物档案</a></li>
+        <li><a href="#mech">机甲科目</a></li>
+        <li><a href="#news">军政资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">星轨共建</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>军历 752 年 · 第七星区</span>
+        <h1 id="heroTitle">星际双男主abo军校：<em>银翼指挥官与金徽副官的轨道协奏</em></h1>
+        <p class="hero-lead">星轨之约以「星际双男主abo军校」为唯一母题，梳理帝国第七军校的编制体系、信息素分级规范、机甲编队战术与双主角的成长曲线。从新生入学演练到深空联合演习，每一次并肩升空，都是一次关于纪律、信任与暗涌情绪的校准。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#cast">查看人物档案</a>
+          <a class="btn btn-ghost" href="#mech">进入机甲科目</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128</b><span>军校特训科目</span></div>
+          <div class="stat"><b>9</b><span>双主角协同评估维度</span></div>
+          <div class="stat"><b>4.9</b><span>读者设定共鸣度</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://picsum.photos/seed/staracademy-orbital/1000/750" alt="星际双男主abo军校的深空机甲编队与轨道训练场，双主角在驾驶舱并肩备战" width="1000" height="750" loading="eager">
+        <figcaption>
+          <b>轨道演习 · 第三编队</b>
+          银翼与金徽在星环穹顶下完成首次双人同步起飞，信息素波动被限制在警戒阈值以内。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world" class="alt-bg" aria-labelledby="worldTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">World Setting</span>
+        <h2 id="worldTitle">星际双男主abo军校的世界观骨架</h2>
+        <p>军校不是背景板，而是整套叙事的发动机。第七军校坐落在环星轨道带，承担帝国高等级军官的定向培养任务，Alpha、Beta 与 Omega 三类体征在同一套课程表下接受考核，信息素管理则被写进校规的第二章。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">体系 · 校规</span>
+          <h3>信息素分级与校园秩序</h3>
+          <p>第七军校将信息素浓度划分为Ⅰ至Ⅴ级，Ⅰ级为常态，Ⅴ级须立即进入隔离舱并上报教官。军校规定，任何引发同队学员体征失稳的行为都将计入飞行档案，这构成了双主角早期最真实的冲突来源。</p>
+        </article>
+        <article class="card">
+          <span class="tag">地理 · 轨道</span>
+          <h3>星环穹顶与实训空域</h3>
+          <p>星环穹顶由十二段可旋转训练舱组成，可模拟零重力、磁暴与高过载三种环境。双主角在第七段的失压演练中第一次完成同步接驳，也第一次让教官组意识到，这两人的协同系数远超同龄学员的平均值。</p>
+        </article>
+        <article class="card">
+          <span class="tag">制度 · 编制</span>
+          <h3>双人编队与指挥链</h3>
+          <p>军校采用双人编队制，一名主驾驶与一名副官共用一套环境感知系统。星际双男主abo军校的核心张力正来自这套编制：等级森严的指挥链，与必须彼此交托后背的搭档关系，被强行绑定在同一条轨道上。</p>
+        </article>
+        <article class="card">
+          <span class="tag">文化 · 传统</span>
+          <h3>校徽、誓词与毕业授勋</h3>
+          <p>银翼徽章代表战斗系，金徽代表指挥与情报系。每年毕业授勋仪式上，搭档会交换各自的副徽，象征"命门互交"。这一传统后来成为双主角关系的重要注脚，也被同人读者反复引用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">科技 · 装备</span>
+          <h3>环境感知与体征抑制器</h3>
+          <p>第二代体征抑制器可实时显示搭档的心率与信息素曲线，本意用于战场急救，却也让情绪的每一次波动都无所遁形。设备的存在，使得这段关系在克制中推进，每一步都留下清晰的数据痕迹。</p>
+        </article>
+        <article class="card">
+          <span class="tag">冲突 · 外部</span>
+          <h3>边境摩擦与联合演习</h3>
+          <p>帝国与邻星系群在第七星区边界保持低烈度对峙，军校学员需以实习编制参与巡航。外部压力让校园内部的竞争与和解都变得具体：胜负不再只是分数，而是编队能否安全返航。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物档案 -->
+  <section id="cast" aria-labelledby="castTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Character Files</span>
+        <h2 id="castTitle">人物档案：双主角的分级与分工</h2>
+        <p>以下档案按体征分级、主攻方向与搭档评估排序，可切换标签筛选，也可在上方检索栏输入姓名、专业或关键词，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="人物标签筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="alpha" aria-pressed="false">Alpha</button>
+          <button class="filter-btn" data-filter="omega" aria-pressed="false">Omega</button>
+          <button class="filter-btn" data-filter="beta" aria-pressed="false">Beta</button>
+        </div>
+        <div class="search-box">
+          <input id="castSearch" type="search" placeholder="搜索姓名、专业或关键词" aria-label="搜索人物档案">
+        </div>
+      </div>
+      <p class="result-hint" id="castHint" role="status">共 4 位档案</p>
+
+      <div class="grid grid-2" id="castGrid">
+        <article class="card figure-card" data-tags="alpha" data-text="商野 银翼 战斗系 alpha 主驾驶 机甲 战术">
+          <img src="https://picsum.photos/seed/shangye-cadet/720/450" alt="银翼战斗系Alpha主驾驶商野站在机甲舱门前，肩章与银翼徽章清晰可见" width="720" height="450" loading="lazy">
+          <div class="figure-body">
+            <h3>商野 · 银翼战斗系主驾驶</h3>
+            <p>Alpha，三级信息素抑制，机甲格斗与高过载机动专精。习惯在起飞前反复核对搭档的供氧参数，被教官评价为"把危险留给自己推演的人"。在星环第七段的失压演练中，他第一次选择不按预案折返。</p>
+            <div class="figure-meta">
+              <span class="chip alpha">Alpha Ⅲ级</span>
+              <span class="chip">战斗系</span>
+              <span class="chip">主驾驶</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-tags="omega" data-text="沈砚 金徽 指挥情报系 omega 副官 信息素 医疗">
+          <img src="https://picsum.photos/seed/shenyan-officer/720/450" alt="金徽指挥情报系Omega副官沈砚在战术终端前查看轨道数据，神情专注" width="720" height="450" loading="lazy">
+          <div class="figure-body">
+            <h3>沈砚 · 金徽指挥情报系副官</h3>
+            <p>Omega，体征曲线稳定但在高强度情境下会被搭档的波动牵动。擅长轨道解算与信息素应急处理，能在三十秒内给出三套撤退方案。他坚持把"抑制器不是枷锁"写进期末论文，引起教官组长时间的讨论。</p>
+            <div class="figure-meta">
+              <span class="chip omega">Omega</span>
+              <span class="chip">指挥系</span>
+              <span class="chip">副官</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-tags="beta" data-text="周长庚 教官 后勤 beta 训练 评级">
+          <img src="https://picsum.photos/seed/zhouchanggeng-trainer/720/450" alt="军校教官周长庚在穹顶训练场巡视，手持记录板评估学员编队" width="720" height="450" loading="lazy">
+          <div class="figure-body">
+            <h3>周长庚 · 穹顶训练场主教官</h3>
+            <p>Beta，服役二十一年后转任教职。他设计的"无预案演练"专挑学员最依赖的环节下手，也正是这套训练逼出了双主角的默契。他极少给出表扬，只在成绩单上写一句：协同系数可继续观察。</p>
+            <div class="figure-meta">
+              <span class="chip">Beta</span>
+              <span class="chip">教官组</span>
+              <span class="chip">演练设计</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card figure-card" data-tags="omega alpha" data-text="安陆 医疗系 救援 omega alpha 混编 医疗舱">
+          <img src="https://picsum.photos/seed/anlu-medic/720/450" alt="军校医疗系学员安陆在医疗舱内调试信息素监测设备，返回的数据流投射在屏幕上" width="720" height="450" loading="lazy">
+          <div class="figure-body">
+            <h3>安陆 · 医疗系救援小组负责人</h3>
+            <p>负责编队返航后的体征评估，是少数能在危机时刻同时安抚两名主角的人。她坚持把每一次演习的生理数据存档，认为"真正的搭档关系，要看数据曲线里有没有一起下落的地方"。她的记录后来成了课程教材案例。</p>
+            <div class="figure-meta">
+              <span class="chip omega">体征评估</span>
+              <span class="chip">医疗系</span>
+              <span class="chip">救援小组</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 机甲科目 -->
+  <section id="mech" class="alt-bg" aria-labelledby="mechTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Mech Curriculum</span>
+        <h2 id="mechTitle">机甲科目与双人协同训练表</h2>
+        <p>军校的课程设计围绕"双人一体"展开。以下五个核心科目构成星际双男主abo军校的实训主线，每一项都要求主驾驶与副官在有限时间内完成信息交换，并把情绪波动压进可控区间。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">科目一</span>
+          <h3>零重力接驳与姿态校准</h3>
+          <p>学员需在旋转穹顶内完成三次无动力接驳，副官负责解算，主驾驶负责姿态微调。评分看的是接驳误差与搭档间的呼叫密度——喊得太少说明没有共享态势，喊得太多则意味着彼此不信任。这节课往往是双主角关系的第一道分水岭。</p>
+        </article>
+        <article class="card">
+          <span class="tag">科目二</span>
+          <h3>高过载机动与体征监控</h3>
+          <p>在持续高G环境中，抑制器会记录双方的心率与信息素曲线。教官明确要求：任何一方体征越线，另一方须在五秒内执行降载。这条规则诞生了无数名场面，也让"先救搭档还是先保任务"成为读者争论最久的议题。</p>
+        </article>
+        <article class="card">
+          <span class="tag">科目三</span>
+          <h3>磁暴盲区通信演练</h3>
+          <p>通信被强制切断后，学员只能依靠事先约定的手势与心跳节律传递信息。双主角在这一科目中发展出一套独属于两人的暗号体系，后来在联合演习中意外救下整支编队，成为校史收录的典型案例。</p>
+        </article>
+        <article class="card">
+          <span class="tag">科目四</span>
+          <h3>信息素应急隔离流程</h3>
+          <p>一旦发生Ⅳ级以上波动，编队须立即进入隔离程序。流程本身冷硬，却因为必须由搭档亲自执行而带上强烈的情绪重量。军校坚持让学员反复演练，理由是"战场上没人会替你把门关上，只有你的副官能"。</p>
+        </article>
+        <article class="card">
+          <span class="tag">科目五</span>
+          <h3>深空返航与残骸规避</h3>
+          <p>毕业考核科目。学员需在布满残骸的轨道带上完成返航，期间不得主动呼叫支援。双主角在这一科目中的表现，被教官组评价为"像一架只有一颗心脏的机甲"，也成了续篇剧情的关键伏笔。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 军政资讯 + 互动 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Campus Dispatch</span>
+        <h2 id="newsTitle">第七军校近期动态与剧情线点评</h2>
+        <p>以下内容按时间倒序排列，涵盖演习公告、学员评级、编队调整与剧情线解析。每条均可点赞、收藏、查看评论，也可一键复制链接分享给同好。</p>
+      </div>
+
+      <ul class="timeline" id="newsList">
+        <li class="tl-item">
+          <span class="tl-date">军历 752 年 11 月 28 日</span>
+          <h3>第七星区联合巡航启动，双人编队首次担任前锋哨</h3>
+          <p>帝国第七军校公布冬季巡航名单，银翼与金徽组成的双人编队被编入前锋哨，负责轨道入口的航线清扫。校方说明，这一安排基于两名学员连续三次协同评估均为优等。剧情层面，这是双主角矛盾由"相互试探"转向"相互托付"的关键节点。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="86">♡ 点赞 <span class="like-num">86</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+            <button class="act toggle-comment">💬 评论（3）</button>
+          </div>
+          <div class="comments" data-show="false">
+            <div class="comment"><span class="avatar" aria-hidden="true">洛</span><div><b>洛星</b><p>前锋哨那段处理得真好，副官把撤退方案压到三十秒以内，是全场最稳的一次。</p></div></div>
+            <div class="comment"><span class="avatar" aria-hidden="true">半</span><div><b>半个弧度</b><p>信息素阈值一直卡在Ⅳ级边缘，这种写法比直接写情绪爆发更有说服力。</p></div></div>
+            <div class="comment"><span class="avatar" aria-hidden="true">渡</span><div><b>渡鸦不飞</b><p>期待后续联合演习里两人交换副徽的桥段。</p></div></div>
+          </div>
+        </li>
+
+        <li class="tl-item">
+          <span class="tl-date">军历 752 年 11 月 15 日</span>
+          <h3>教官组修订《信息素管理细则》，隔离舱使用权限下放</h3>
+          <p>修订后的细则允许副官在低烈度情境下独立执行隔离程序，无需等待教官到场。这一改动直接影响双主角的相处方式：沈砚得以在第一时间处理商野的体征波动，两人之间多了一重"必须亲自负责"的关系，少了一层制度遮蔽。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="64">♡ 点赞 <span class="like-num">64</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+            <button class="act toggle-comment">💬 评论（2）</button>
+          </div>
+          <div class="comments" data-show="false">
+            <div class="comment"><span class="avatar" aria-hidden="true">霜</span><div><b>霜降七日</b><p>细则一改，剧情张力立刻变了，之前靠教官解围，现在得自己扛。</p></div></div>
+            <div class="comment"><span class="avatar" aria-hidden="true">屿</span><div><b>灰屿</b><p>权限下放这个设定很军校。</p></div></div>
+          </div>
+        </li>
+
+        <li class="tl-item">
+          <span class="tl-date">军历 752 年 10 月 30 日</span>
+          <h3>星环第七段失压演练复盘：协同系数创校史新高</h3>
+          <p>复盘报告显示，双主角在失压后的十七秒内完成两次态势同步，且未触发任何一级警报。教官周长庚在评语中写道：他们把撤退预案当成了进攻路线来用。这段话随后被学员复制成训练室墙上的标语。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="112">♡ 点赞 <span class="like-num">112</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+            <button class="act toggle-comment">💬 评论（2）</button>
+          </div>
+          <div class="comments" data-show="false">
+            <div class="comment"><span class="avatar" aria-hidden="true">岚</span><div><b>岚音</b><p>“把撤退预案当进攻路线”，这句评语太贴了。</p></div></div>
+            <div class="comment"><span class="avatar" aria-hidden="true">砾</span><div><b>砾石</b><p>十七秒两次同步，数据写得越细越让人上头。</p></div></div>
+          </div>
+        </li>
+
+        <li class="tl-item">
+          <span class="tl-date">军历 752 年 10 月 12 日</span>
+          <h3>医疗系提出新方案：双人编队体征曲线联合建模</h3>
+          <p>安陆带领的救援小组提交方案，主张将搭档双方的体征曲线合并建模，以提前预判协同失效风险。方案在教官组内部引发争议，支持者认为这能显著降低返航事故率，反对者则担心过度依赖数据会削弱临场判断。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false" data-count="47">♡ 点赞 <span class="like-num">47</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+            <button class="act toggle-comment">💬 评论（2）</button>
+          </div>
+          <div class="comments" data-show="false">
+            <div class="comment"><span class="avatar" aria-hidden="true">渊</span><div><b>深渊</b><p>联合建模这个点很有戏，写作里可以反复用。</p></div></div>
+            <div class="comment"><span class="avatar" aria-hidden="true">芷</span><div><b>白芷</b><p>支持安陆，数据是记录的另一种方式。</p></div></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于星际双男主abo军校的常见疑问</h2>
+        <p>以下问题来自读者与同好反馈，点击即可展开查看。若仍有疑问，可通过页面底部的共建入口提交。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <details class="faq-item" data-open="false" open>
+          <summary class="faq-q">双主角的体征分级为什么刻意保持克制？ <span class="arrow" aria-hidden="true">▾</span></summary>
+          <div class="faq-a"><p>克制是这套设定的核心审美。军校环境强调纪律与秩序，信息素若频繁失控，"军校"就成了摆设。把波动压在Ⅲ至Ⅳ级之间，既能制造紧张，又让每一次靠近都显得有分量、有代价。</p></div>
+        </details>
+        <details class="faq-item" data-open="false">
+          <summary class="faq-q">双人编队制对剧情推进起了什么作用？ <span class="arrow" aria-hidden="true">▾</span></summary>
+          <div class="faq-a"><p>它把两人强行绑在同一套生存系统里。主驾驶掌控机动，副官掌控信息，任何一方都不能独立完成使命。这种结构性依赖比"主动靠近"更有说服力，也让冲突难以靠回避解决。</p></div>
+        </details>
+        <details class="faq-item" data-open="false">
+          <summary class="faq-q">机甲与现代武器设定为什么偏重机械可靠性？ <span class="arrow" aria-hidden="true">▾</span></summary>
+          <div class="faq-a"><p>设定里大量出现抑制器、供氧参数与告警阈值，是为了让情感节点有物理刻度。当读者知道"再等三秒就会触发一级警报"，那三秒里的选择就变成了有重量的决定，而不是抽象的心情。</p></div>
+        </details>
+        <details class="faq-item" data-open="false">
+          <summary class="faq-q">教官组在双主角关系中扮演什么角色？ <span class="arrow" aria-hidden="true">▾</span></summary>
+          <div class="faq-a"><p>教官组既是规则的制定者，也是规则的松动者。周长庚设计的无预案演练逼出默契，而《信息素管理细则》的修订，又把处理危机的责任交回搭档手里。制度随着关系成长，故事才有纵向推进感。</p></div>
+        </details>
+        <details class="faq-item" data-open="false">
+          <summary class="faq-q">如何理解"命门互交"的副徽传统？ <span class="arrow" aria-hidden="true">▾</span></summary>
+          <div class="faq-a"><p>这是军校最被反复引用的仪式。副徽本身没有战术价值，价值在于公开承认：我的安全阈值由你掌握。它让一段关系的确认，不必依赖表白，而依赖一次被全校见证的、结构性的托付。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2 id="joinTitle">加入星轨之约共建计划</h2>
+          <p>欢迎提交你整理的星际双男主abo军校设定梳理、演习复盘与剧情解析。我们会逐条审阅，有价值的稿件将收录进下一期军历刊载。也可以拨打共建热线或发送邮件到编辑组，反馈你在阅读中发现的问题。</p>
+          <div class="hero-cta" style="margin-bottom:0">
+            <button class="btn btn-ghost" id="openSubmit">提交稿件</button>
+            <button class="btn btn-ghost" id="copyMail">复制编辑邮箱</button>
+          </div>
+        </div>
+        <div class="card" style="background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.28);box-shadow:none;color:#eef1ff">
+          <h3 style="color:#fff">本期征集方向</h3>
+          <p style="color:#d6dcf9;margin:0">① 双人编队协同评估模型推演<br>② 星环穹顶各段训练场景设计<br>③ 配角线索与支线剧情补完<br>④ 信息素抑制器的技术设定考据</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">星</span>星轨之约</div>
+        <p>专注于星际双男主abo军校题材的设定梳理与剧情解析，内容由读者共建、编辑组复核。所有人物、演习与军校编制均为本专题的原创设定，用于创作讨论。</p>
+      </div>
+      <div>
+        <h4>专题栏目</h4>
+        <ul>
+          <li><a href="#world">军校世界观骨架</a></li>
+          <li><a href="#cast">双主角人物档案</a></li>
+          <li><a href="#mech">机甲协同科目</a></li>
+          <li><a href="#news">第七军校动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#faq">体征分级问答</a></li>
+          <li><a href="#faq">双人编队制度解释</a></li>
+          <li><a href="#join">副徽传统考据</a></li>
+          <li><a href="#join">共建投稿指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#join">编辑邮箱：editor@xinggui.example</a></li>
+          <li><a href="#join">共建反馈：提交稿件入口</a></li>
+          <li><a href="#top">返回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星轨之约 · 星际双男主abo军校专题</span>
+      <span>军历 752 年 12 月 · 第七军校校史资料整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交稿件</h3>
+    <p>请简要说明你的稿件方向与核心设定，编辑组会在五个工作日内通过邮箱回复。涉及星际双男主abo军校的设定考据与演习复盘将优先审阅。</p>
+    <form id="submitForm">
+      <div class="modal-field">
+        <label for="subName">署名</label>
+        <input id="subName" type="text" required placeholder="例如：第七军校校史组">
+      </div>
+      <div class="modal-field">
+        <label for="subMail">联系邮箱</label>
+        <input id="subMail" type="email" required placeholder="you@example.com">
+      </div>
+      <div class="modal-field">
+        <label for="subText">稿件方向</label>
+        <textarea id="subText" required placeholder="双人编队协同模型推演 / 失压演练复盘 / 人物支线补完……"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.getAttribute('data-open') === 'true';
+    mainNav.setAttribute('data-open', String(!open));
+    navToggle.setAttribute('aria-expanded', String(!open));
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.setAttribute('data-open','false');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.setAttribute('data-show','true');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.setAttribute('data-show','false');
+    }, 2200);
+  }
+
+  /* ---------- 人物筛选与搜索 ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('castSearch');
+  var castCards = Array.prototype.slice.call(document.querySelectorAll('#castGrid .figure-card'));
+  var castHint = document.getElementById('castHint');
+  var activeFilter = 'all';
+
+  function applyCastFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    castCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q === '' && activeFilter === 'all'){
+      castHint.textContent = '共 ' + visible + ' 位档案';
+    }else{
+      castHint.textContent = visible === 0
+        ? '未找到匹配「' + (q || activeFilter) + '」的档案，请更换关键词或标签。'
+        : '匹配到 ' + visible + ' 位档案' + (q ? '，关键词：' + q : '');
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyCastFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyCastFilter);
+
+  /* ---------- 点赞 / 收藏 / 评论 / 复制 ---------- */
+  document.querySelectorAll('#newsList .tl-item').forEach(function(item, idx){
+    var like = item.querySelector('.like');
+    var likeNum = item.querySelector('.like-num');
+    var fav = item.querySelector('.fav');
+    var copy = item.querySelector('.copy');
+    var toggleC = item.querySelector('.toggle-comment');
+    var comments = item.querySelector('.comments');
+
+    if(like){
+      like.addEventListener('click', function(){
+        var pressed = like.getAttribute('aria-pressed') === 'true';
+        var base = parseInt(like.getAttribute('data-count'), 10);
+        like.setAttribute('aria-pressed', String(!pressed));
+        likeNum.textContent = String(!pressed ? base + 1 : base);
+      });
+    }
+    if(fav){
+      fav.addEventListener('click', function(){
+        var pressed = fav.getAttribute('aria-pressed') === 'true';
+        fav.setAttribute('aria-pressed', String(!pressed));
+        fav.textContent = !pressed ? '★ 已收藏' : '☆ 收藏';
+        showToast(!pressed ? '已加入收藏' : '已取消收藏');
+      });
+    }
+    if(copy){
+      copy.addEventListener('click', function(){
+        var url = location.origin + location.pathname + '#news';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('链接已复制，可分享给同好');
+          }, function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        }else{
+          showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+        }
+      });
+    }
+    if(toggleC && comments){
+      toggleC.addEventListener('click', function(){
+        var open = comments.getAttribute('data-show') === 'true';
+        comments.setAttribute('data-show', String(!open));
+        toggleC.setAttribute('aria-expanded', String(!open));
+        toggleC.textContent = open ? '💬 评论（' + comments.querySelectorAll('.comment').length + '）' : '💬 收起评论';
+      });
+    }
+  });
+
+  /* ---------- FAQ 展开折叠（同步 data-open 供样式使用） ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(details){
+    details.addEventListener('toggle', function(){
+      details.setAttribute('data-open', String(details.open));
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  var submitForm = document.getElementById('submitForm');
+
+  function openModal(){
+    modalMask.setAttribute('data-show','true');
+    document.getElementById('subName').focus();
+  }
+  function closeModalFn(){
+    modalMask.setAttribute('data-show','false');
+  }
+  openSubmit.addEventListener('click', openModal);
+  closeModal.addEventListener('click', closeModalFn);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModalFn();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.getAttribute('data-show') === 'true'){
+      closeModalFn();
+    }
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModalFn();
+    submitForm.reset();
+    showToast('稿件已提交，编辑组会尽快回复');
+  });
+
+  /* ---------- 复制邮箱 ---------- */
+  var copyMail = document.getElementById('copyMail');
+  copyMail.addEventListener('click', function(){
+    var mail = 'editor@xinggui.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('编辑邮箱已复制：' + mail);
+      }, function(){
+        showToast('请在页脚手动复制编辑邮箱');
+      });
+    }else{
+      showToast('请在页脚手动复制编辑邮箱');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.setAttribute('data-show', String(window.scrollY > 420));
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
